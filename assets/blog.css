@@ -212,10 +212,18 @@ a { color: inherit; }
 }
 
 .pagination-pages {
+  max-width: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-wrap: wrap;
   gap: 8px;
+}
+
+.pagination-ellipsis {
+  min-width: 12px;
+  color: var(--muted);
+  text-align: center;
 }
 
 .pagination-link {
@@ -241,6 +249,11 @@ a.pagination-link:hover {
   color: var(--green-dark);
   border-color: rgba(92,184,92,.65);
   background: var(--green-light);
+}
+
+.pagination-link:focus-visible {
+  outline: 3px solid var(--green-dark);
+  outline-offset: 3px;
 }
 
 .pagination-link.is-current {
@@ -371,6 +384,11 @@ a.pagination-link:hover {
   .pagination-pages {
     order: -1;
     flex-basis: 100%;
+    gap: 4px;
+  }
+  .pagination-pages .pagination-link {
+    flex-shrink: 0;
+    padding-inline: 8px;
   }
   .pagination-direction {
     flex: 1;

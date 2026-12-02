@@ -77,8 +77,14 @@ description: Catatan Khairul Khakim seputar LSP, sertifikasi kompetensi, adminis
           <span class="pagination-link pagination-direction is-disabled" aria-disabled="true">← Sebelumnya</span>
         {% endif %}
 
+        {% assign page_start = current_page_number | minus: 2 | at_least: 1 %}
+        {% assign page_end = page_start | plus: 4 | at_most: paginator.total_pages %}
+        {% assign page_start = page_end | minus: 4 | at_least: 1 %}
         <div class="pagination-pages" aria-label="Nomor halaman">
-          {% for page_number in (1..paginator.total_pages) %}
+          {% if page_start > 1 %}
+            <span class="pagination-ellipsis" aria-hidden="true">&hellip;</span>
+          {% endif %}
+          {% for page_number in (page_start..page_end) %}
             {% if page_number == current_page_number %}
               <span class="pagination-link is-current" aria-current="page">{{ page_number }}</span>
             {% else %}
@@ -90,6 +96,9 @@ description: Catatan Khairul Khakim seputar LSP, sertifikasi kompetensi, adminis
               <a class="pagination-link" href="{{ page_path | relative_url }}" aria-label="Buka halaman {{ page_number }}">{{ page_number }}</a>
             {% endif %}
           {% endfor %}
+          {% if page_end < paginator.total_pages %}
+            <span class="pagination-ellipsis" aria-hidden="true">&hellip;</span>
+          {% endif %}
         </div>
 
         {% if paginator.next_page %}
