@@ -1,6 +1,7 @@
 ---
 title: Evaluasi Hasil Pekerjaan dengan Menutup Temuan Berulang
 date: 2026-11-29 08:15:00 +07:00
+last_modified_at: 2026-12-07T09:30:00+07:00
 description: Temuan berulang membutuhkan catatan tindak lanjut dan pemeriksaan penyelesaian agar status masalah kebersihan dapat dijelaskan dengan jelas.
 cover: /uploads/evaluasi-hasil-pekerjaan-dengan-menutup-temuan-berulang.jpg
 cover_alt: Ilustrasi pemimpin regu dan petugas kebersihan memeriksa kembali sudut area kantor setelah tindak lanjut pekerjaan.
@@ -23,7 +24,7 @@ Temuan berulang dapat dibahas bersama regu melalui rincian pekerjaan, informasi 
 
 Setelah tindakan dilakukan, atur pemeriksaan ulang sesuai prosedur dan kriteria hasil yang digunakan pada lokasi kerja. Selain itu, catat kondisi yang ditemukan agar status penyelesaian tidak hanya bergantung pada laporan bahwa tugas telah dilaksanakan. Jika hasil belum sesuai, jelaskan bagian yang masih terbuka dan tindak lanjut berikutnya.
 
-**Baca juga:** [Evaluasi Hasil Pekerjaan: Bukti Kendali Supervisor](https://khakim.my.id/blog/evaluasi-hasil-pekerjaan-bukti-kendali-supervisor/)
+**Baca juga:** [Supervisor Klining Servis: Mengatur Mutu dan Tim Kerja](https://khakim.my.id/blog/supervisor-klining-servis-mengatur-mutu-dan-tim-kerja/)
 
 ## Menjelaskan dasar penyelesaian temuan
 

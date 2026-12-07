@@ -1,6 +1,7 @@
 ---
 title: Merawat Tanaman di Taman dengan Catatan Perubahan Daun
 date: 2026-11-30 08:15:00 +07:00
+last_modified_at: 2026-12-07T09:30:00+07:00
 description: Perubahan daun perlu dicatat dengan lokasi, waktu, dan kondisi yang jelas agar petugas dapat meneruskan pemeriksaan serta arahan perawatan.
 cover: /uploads/merawat-tanaman-di-taman-dengan-catatan-perubahan-daun.jpg
 cover_alt: Ilustrasi petugas taman mengamati daun yang mulai menguning pada tanaman hias di area taman.
@@ -33,6 +34,6 @@ Perubahan warna daun dapat berkaitan dengan beberapa kondisi sehingga pemeriksaa
 
 Setelah tindak lanjut dilakukan, catat perkembangan pada tanaman yang sama agar informasi antarwaktu dapat dibandingkan. Sementara itu, konfirmasikan kebutuhan bukti dan persyaratan sertifikasi kepada lembaga pelaksana sesuai skema yang dipilih. Kebiasaan merawat tanaman di taman dengan catatan yang jelas membantu regu melanjutkan pemantauan secara lebih terarah.
 
-**Baca juga:** [Petugas Kebersihan Taman: Menata Bukti Kompetensi Kerja](https://khakim.my.id/blog/petugas-kebersihan-taman-menata-bukti-kompetensi-kerja/)
+**Baca juga:** [Petugas Kebersihan Taman: Kompetensi dan Mutu Layanan](https://khakim.my.id/blog/petugas-kebersihan-taman-kompetensi-dan-mutu-layanan/)
 
 **Tags:** merawat tanaman di taman, pengamatan kondisi daun, petugas taman, Team Leader, bukti kompetensi perawatan taman

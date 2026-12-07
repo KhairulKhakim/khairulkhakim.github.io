@@ -1,6 +1,7 @@
 ---
 title: "Perawatan Lantai Saat Ruang Harus Segera Dipakai Lagi"
 date: 2026-12-05 08:15:00 +07:00
+last_modified_at: 2026-12-07T09:30:00+07:00
 description: "Permintaan memakai ruang kembali perlu dikoordinasikan berdasarkan kondisi hasil perawatan dan ketentuan serah terima, bukan hanya perubahan jadwal pengguna."
 cover: /uploads/perawatan-lantai-saat-ruang-harus-segera-dipakai-lagi.jpg
 cover_alt: "Ilustrasi petugas kebersihan dan koordinator membahas kesiapan ruang setelah perawatan lantai dari luar area kerja."
@@ -23,7 +24,7 @@ Jika metode yang dipakai memiliki ketentuan waktu tunggu, ikuti petunjuk kerja y
 
 Sebagai latihan, bayangkan pengguna meminta ruang rapat dibuka ketika petugas masih menyelesaikan pemeriksaan akhir hasil perawatan. Petugas kemudian dapat menyampaikan tahap yang tersisa serta meminta penanggung jawab mengoordinasikan kebutuhan penggunaan ruang kepada pihak terkait. Contoh tersebut merupakan situasi pembelajaran, bukan laporan pekerjaan nyata atau ketentuan bagi semua jenis lantai.
 
-**Baca juga:** [Kliner Spesialis Lantai: Bukti Perawatan yang Aman](https://khakim.my.id/blog/kliner-spesialis-lantai-bukti-perawatan-yang-aman/)
+**Baca juga:** [Kliner Spesialis Lantai: Persiapan Bukti Kompetensi](https://khakim.my.id/blog/kliner-spesialis-lantai-persiapan-bukti-kompetensi/)
 
 ## Mencatat keputusan penggunaan ruang
 

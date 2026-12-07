@@ -1,6 +1,7 @@
 ---
 title: "Packing List Ekspor Saat Satuan Jumlah Barang Berbeda"
 date: 2026-12-03 09:00:00 +07:00
+last_modified_at: 2026-12-07T09:30:00+07:00
 description: "Bedakan jumlah kemasan dengan jumlah barang agar rincian packing list tidak menimbulkan salah tafsir saat administrasi dan gudang berkoordinasi."
 cover: /uploads/packing-list-ekspor-saat-satuan-jumlah-barang-berbeda.jpg
 cover_alt: "Ilustrasi petugas administrasi dan gudang memeriksa kemasan luar serta kotak kecil di meja pengemasan."
@@ -23,7 +24,7 @@ Sebagai contoh latihan, satu kelompok barang dapat dikemas dalam beberapa kotak 
 
 Selain nama satuan, periksa pengertian set apabila istilah tersebut dipakai dalam catatan barang yang akan dikirim. Jika isi set belum dijelaskan, mintalah konfirmasi kepada penanggung jawab sebelum mengubahnya menjadi jumlah satuan lain. Simpan dasar penjelasan agar bagian administrasi dan gudang dapat memakai pengertian yang sama.
 
-**Baca juga:** [Membuat Packing List: Menjaga Rincian Kiriman Ekspor](https://khakim.my.id/blog/membuat-packing-list-menjaga-rincian-kiriman-ekspor/)
+**Baca juga:** [Administrasi Logistik Ekspor: Teliti Memeriksa Dokumen](https://khakim.my.id/blog/administrasi-logistik-ekspor-teliti-memeriksa-dokumen/)
 
 ## Memeriksa kesesuaian antarcatatan
 
