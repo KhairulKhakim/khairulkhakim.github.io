@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://khakim.my.id/sitemap.xml
 Sitemap: https://khakim.my.id/sitemap.txt
+Sitemap: https://khakim.my.id/sitemap-pages.xml
