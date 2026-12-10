@@ -1,0 +1,38 @@
+<div class="theme-picker">
+  <button type="button" class="theme-toggle-btn" id="themeToggleBtn" onclick="toggleThemePanel()" aria-expanded="false" aria-controls="themePanel" title="Ganti Tema"> TEMA </button>
+  <div class="theme-panel" id="themePanel">
+    <div class="theme-panel-title">Pilih Tema</div>
+    <div class="theme-options">
+      <button type="button" class="theme-opt active" id="opt-default" onclick="applyTheme('default')" aria-pressed="true" title="Hijau (Default)">
+        <div class="theme-swatch" style="background: linear-gradient(135deg, #5cb85c, #3a7d3a)"></div>
+        <span>Hijau</span>
+      </button>
+      <button type="button" class="theme-opt" id="opt-apple" onclick="applyTheme('apple')" aria-pressed="false" title="Apple">
+        <div class="theme-swatch" style="background: conic-gradient(#0066cc 0 180deg, #f5f5f7 180deg 360deg)"></div>
+        <span>Apple</span>
+      </button>
+      <button type="button" class="theme-opt" id="opt-dark" onclick="applyTheme('dark')" aria-pressed="false" title="Dark Mode">
+        <div class="theme-swatch" style="background: conic-gradient(#111113 0 180deg, #4da6ff 180deg 360deg)"></div>
+        <span>Dark</span>
+      </button>
+      <button type="button" class="theme-opt" id="opt-blue" onclick="applyTheme('blue')" aria-pressed="false" title="Biru">
+        <div class="theme-swatch" style="background: linear-gradient(135deg, #3b82f6, #1d4ed8)"></div>
+        <span>Biru</span>
+      </button>
+      <button type="button" class="theme-opt" id="opt-purple" onclick="applyTheme('purple')" aria-pressed="false" title="Ungu">
+        <div class="theme-swatch" style="background: linear-gradient(135deg, #8b5cf6, #6d28d9)"></div>
+        <span>Ungu</span>
+      </button>
+      <button type="button" class="theme-opt" id="opt-orange" onclick="applyTheme('orange')" aria-pressed="false" title="Oranye">
+        <div class="theme-swatch" style="background: linear-gradient(135deg, #f97316, #c2410c)"></div>
+        <span>Oranye</span>
+      </button>
+      <button type="button" class="theme-opt" id="opt-rose" onclick="applyTheme('rose')" aria-pressed="false" title="Merah Muda">
+        <div class="theme-swatch" style="background: linear-gradient(135deg, #f43f5e, #be123c)"></div>
+        <span>Pink</span>
+      </button>
+    </div>
+    <div class="theme-divider"></div>
+    <button type="button" class="theme-reset" onclick="applyTheme('default')">↺ Reset Default</button>
+  </div>
+</div>

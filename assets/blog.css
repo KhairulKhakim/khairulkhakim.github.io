@@ -30,7 +30,7 @@ a { color: inherit; }
     z-index: 100;
     background: rgba(255,255,255,0.95);
     backdrop-filter: blur(12px);
-    border-bottom: 1px solid rgba(92,184,92,0.15);
+    border-bottom: 1px solid color-mix(in srgb, var(--green) 15%, transparent);
     padding: 0 5%;
     display: flex;
     align-items: center;
@@ -93,13 +93,13 @@ a { color: inherit; }
     align-items: center;
     gap: 6px;
     transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
-    box-shadow: 0 4px 14px rgba(92,184,92,0.35);
+    box-shadow: 0 4px 14px color-mix(in srgb, var(--green) 35%, transparent);
   }
 
 .btn-hire:hover {
     background: var(--green-dark);
     transform: translateY(-1px);
-    box-shadow: 0 6px 20px rgba(92,184,92,0.45);
+    box-shadow: 0 6px 20px color-mix(in srgb, var(--green) 45%, transparent);
   }
 
 .nav-actions {
@@ -108,17 +108,6 @@ a { color: inherit; }
     gap: 8px;
   }
 
-.btn-blog-mobile {
-    display: none;
-    color: var(--green-dark);
-    border: 1.5px solid rgba(92,184,92,0.45);
-    border-radius: 8px;
-    padding: 9px 14px;
-    font-size: 14px;
-    font-weight: 700;
-    text-decoration: none;
-    background: var(--white);
-  }
 
 .site-footer {
     background: var(--ink);
@@ -188,7 +177,7 @@ a { color: inherit; }
 .social-btn:hover {
     border-color: var(--green);
     color: var(--green);
-    background: rgba(92,184,92,0.08);
+    background: color-mix(in srgb, var(--green) 8%, transparent);
   }
 
 .footer-copy {
@@ -213,7 +202,6 @@ a { color: inherit; }
 @media (max-width: 1000px) {
   .site-nav { padding: 0 4%; }
   .nav-links { display: none; }
-  .btn-blog-mobile { display: inline-flex; align-items: center; min-height: 44px; }
   .footer-inner { flex-direction: column; align-items: flex-start; }
   .footer-links { display: none; }
   .social-btn { width: 44px; height: 44px; }
@@ -222,7 +210,6 @@ a { color: inherit; }
 @media (max-width: 420px) {
   .nav-logo { font-size: 16px; }
   .nav-actions { gap: 6px; }
-  .btn-blog-mobile { padding: 9px 10px; }
   .btn-hire { padding: 10px 12px; min-height: 44px; }
 }
 
@@ -234,8 +221,8 @@ a { color: inherit; }
 .blog-hero {
   padding: 88px 5% 72px;
   background:
-    radial-gradient(circle at 85% 20%, rgba(92,184,92,.18), transparent 28%),
-    linear-gradient(135deg, #f8fff8 0%, #e8f5e8 100%);
+    radial-gradient(circle at 85% 20%, var(--green-light), transparent 28%),
+    linear-gradient(135deg, var(--lime-light, #f8fff8), var(--green-light));
 }
 
 .blog-hero-inner,
@@ -284,17 +271,17 @@ a { color: inherit; }
   display: flex;
   flex-direction: column;
   min-height: 330px;
-  background: var(--white);
+  background: var(--card-bg, var(--white));
   border: 1px solid var(--line);
-  border-radius: 18px;
+  border-radius: var(--card-radius, 18px);
   box-shadow: 0 12px 36px rgba(15, 17, 23, 0.06);
   transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
 }
 
 .post-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(92,184,92,.55);
-  box-shadow: 0 18px 48px rgba(58, 125, 58, 0.12);
+  border-color: color-mix(in srgb, var(--green) 55%, transparent);
+  box-shadow: 0 18px 48px color-mix(in srgb, var(--green-dark) 12%, transparent);
 }
 
 .post-cover {
@@ -309,7 +296,7 @@ a { color: inherit; }
   display: grid;
   place-items: center;
   color: var(--green-dark);
-  background: linear-gradient(135deg, var(--green-light), #d1fae5);
+  background: linear-gradient(135deg, var(--green-light), var(--lime-light, #f0fdf0));
   font-family: "Fraunces", serif;
   font-size: 34px;
   font-weight: 700;
@@ -400,7 +387,7 @@ a { color: inherit; }
 a.pagination-link:hover {
   transform: translateY(-2px);
   color: var(--green-dark);
-  border-color: rgba(92,184,92,.65);
+  border-color: color-mix(in srgb, var(--green) 65%, transparent);
   background: var(--green-light);
 }
 
@@ -413,7 +400,7 @@ a.pagination-link:hover {
   color: var(--white);
   background: var(--green-dark);
   border-color: var(--green-dark);
-  box-shadow: 0 6px 18px rgba(58, 125, 58, .2);
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--green-dark) 20%, transparent);
 }
 
 .pagination-direction { min-width: 128px; }
@@ -434,7 +421,7 @@ a.pagination-link:hover {
 .empty-state {
   padding: 56px;
   text-align: center;
-  border: 1px dashed rgba(92,184,92,.55);
+  border: 1px dashed color-mix(in srgb, var(--green) 55%, transparent);
   border-radius: 18px;
   background: var(--green-light);
 }
@@ -449,7 +436,7 @@ a.pagination-link:hover {
 
 .article-header {
   padding: 76px 5% 48px;
-  background: linear-gradient(135deg, #f8fff8, var(--green-light));
+  background: linear-gradient(135deg, var(--lime-light, #f8fff8), var(--green-light));
 }
 
 .article-header h1 {
@@ -531,4 +518,22 @@ a.pagination-link:hover {
     min-width: 0;
   }
   .empty-state { padding: 36px 22px; }
+}
+
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --card-bg: #1f1f23;
+}
+
+html[data-theme="dark"] .pagination-link.is-disabled { color: #9ca3af; }
+html[data-theme="dark"] .article-content a { color: var(--green-dark); }
+
+html[data-theme="apple"] .blog-hero h1,
+html[data-theme="apple"] .article-header h1,
+html[data-theme="apple"] .post-card h2,
+html[data-theme="apple"] .article-content h2,
+html[data-theme="apple"] .article-content h3 {
+  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Inter", system-ui, sans-serif;
+  font-weight: 600;
 }

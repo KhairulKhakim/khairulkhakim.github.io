@@ -14,6 +14,7 @@ description: Catatan Khairul Khakim seputar LSP, sertifikasi kompetensi, adminis
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="/assets/site-theme.js?v=20261210-menu-theme"></script>
     <title>{% if current_page_number > 1 %}Blog - Halaman {{ current_page_number }}{% else %}Blog{% endif %} | Khairul Khakim</title>
     <link rel="icon" type="image/png" href="/favicon.png">
     <meta name="description" content="{{ page.description }}">
@@ -21,7 +22,9 @@ description: Catatan Khairul Khakim seputar LSP, sertifikasi kompetensi, adminis
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/blog.css?v=20261210-shell">
+    <link rel="stylesheet" href="/assets/blog.css?v=20261210-menu-theme">
+    <link rel="stylesheet" href="/assets/site-theme.css?v=20261210-menu-theme">
+    <script src="/assets/site-navigation.js?v=20261210-menu-theme" defer></script>
   </head>
   <body>
     {% include blog-header.html %}
@@ -110,5 +113,6 @@ description: Catatan Khairul Khakim seputar LSP, sertifikasi kompetensi, adminis
     </main>
 
     {% include blog-footer.html %}
+    {% include theme-picker.html %}
   </body>
 </html>
