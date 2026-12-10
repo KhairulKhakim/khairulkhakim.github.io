@@ -24,16 +24,7 @@ description: Catatan Khairul Khakim seputar LSP, sertifikasi kompetensi, adminis
     <link rel="stylesheet" href="/assets/blog.css">
   </head>
   <body>
-    <nav class="site-nav" aria-label="Navigasi utama">
-      <a class="site-logo" href="/#home">Khairul <span>Khakim</span></a>
-      <ul class="site-links">
-        <li><a href="/#about">About</a></li>
-        <li><a href="/#experience">Experience</a></li>
-        <li><a href="/#projects">Projects</a></li>
-        <li class="keep-mobile"><a href="/blog/" aria-current="page">Blog</a></li>
-        <li class="keep-mobile"><a class="nav-contact" href="/#contact">Contact</a></li>
-      </ul>
-    </nav>
+    {% include blog-header.html %}
 
     <header class="blog-hero">
       <div class="blog-hero-inner">
@@ -118,11 +109,6 @@ description: Catatan Khairul Khakim seputar LSP, sertifikasi kompetensi, adminis
       {% endif %}
     </main>
 
-    <footer class="site-footer">
-      <div class="site-footer-inner">
-        <span>© {{ "now" | date: "%Y" }} Khairul Khakim</span>
-        <a href="/#contact">Mari bekerja sama</a>
-      </div>
-    </footer>
+    {% include blog-footer.html %}
   </body>
 </html>
