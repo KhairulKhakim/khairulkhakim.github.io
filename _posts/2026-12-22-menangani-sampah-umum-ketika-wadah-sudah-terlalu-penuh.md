@@ -19,7 +19,7 @@ Bagi pemimpin regu, masalah tersebut menyangkut kesiapan perlengkapan, pembagian
 
 Pertama, amati kondisi wadah dan area sekitarnya melalui cara yang diizinkan prosedur lokasi kerja. Pastikan pekerjaan masih termasuk penanganan sampah umum sebelum mengatur pengambilannya bersama regu sesuai pembagian area yang menjadi tanggung jawabnya. Apabila ada isi atau kondisi yang meragukan, ikuti alur pelaporan untuk memperoleh arahan penanganan yang sesuai.
 
-Selanjutnya, siapkan kantong pengganti, alat angkut, serta perlindungan diri berdasarkan kebutuhan dan prosedur yang berlaku di area kerja tersebut. Jangan menekan isi wadah dengan tangan agar kantong terlihat lebih muat atau mudah diikat. Jika kondisinya menyulitkan penanganan biasa, minta bantuan atau petunjuk penanggung jawab sebelum melanjutkan pekerjaan.
+Selanjutnya, siapkan kantong pengganti, alat angkut, serta perlindungan diri berdasarkan kebutuhan dan prosedur yang berlaku di area kerja tersebut. Jangan menekan isi wadah dengan tangan untuk menambah ruang atau memudahkan pengikatan kantong. Jika kondisinya menyulitkan penanganan biasa, minta bantuan atau petunjuk penanggung jawab sebelum melanjutkan pekerjaan.
 
 Kemudian, koordinasikan pengambilan dengan penggunaan koridor dan titik pengumpulan yang telah ditetapkan. Sampaikan kepada rekan kerja apabila jalur sedang dipakai atau alat angkut belum tersedia di lokasi. Pengaturan ini membantu regu menentukan urutan pekerjaan tanpa meninggalkan kantong di area yang mengganggu akses pengguna fasilitas.
 
